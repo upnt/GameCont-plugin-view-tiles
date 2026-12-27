@@ -1,0 +1,15 @@
+name: Release
+
+# v1.2.3 のタグを push すると、zip を作って Release で公開する。番号は src/plugin.json の version と同じにする
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: write
+  id-token: write
+  attestations: write
+
+jobs:
+  release:
+    uses: upnt/GameCont-plugins/.github/workflows/release-plugin.yml@v1

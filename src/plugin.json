@@ -1,0 +1,10 @@
+{
+  "id": "view-tiles",
+  "name": "タイル",
+  "version": "1.0.0",
+  "category": "view",
+  "description": "小さな画像をすき間なく並べ、一度にたくさんのゲームを表示します。大きさを変えられます。",
+  "author": "upnt",
+  "apiVersion": 1,
+  "assembly": "GameCont.Plugin.TilesView.dll"
+}
